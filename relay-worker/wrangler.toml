@@ -10,3 +10,4 @@ class_name = "RelayDropDO"
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["RelayDropDO"]
+# deploy diehao-sync
